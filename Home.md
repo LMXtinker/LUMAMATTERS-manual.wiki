@@ -48,7 +48,7 @@ Projection-mapping, LED and AV people who plan shows at the desk: pick projector
 - [Placing projectors](Placing-Projectors)
 - [Analysis: lux, overlap, pixels](Analysis)
 - [Variations and Compare](Setups-and-Compare)
-- [Measure tools](Measure-Tools) (coming: not in this build yet)
+- [Measure tools](Measure-Tools)
 - [Textures](Textures)
 - [People](People)
 - [Report and PDF](Report-and-PDF)
@@ -62,3 +62,5 @@ Projection-mapping, LED and AV people who plan shows at the desk: pick projector
 - [Glossary](Glossary)
 
 New here? Start with [Install](Install), then run **Help > Tutorial** in the app.
+
+See also: [Install](Install), [Interface Tour](Interface-Tour), [FAQ](FAQ), [Glossary](Glossary)
