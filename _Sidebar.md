@@ -1,5 +1,7 @@
 **[Home](Home)**
 
+**[What's new](Whats-New)**
+
 **Getting started**
 - [Install](Install)
 - [First start and workspace](First-Start-and-Workspace)
