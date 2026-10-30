@@ -27,6 +27,7 @@
 - [Textures](Textures)
 - [People](People)
 - [Report and PDF](Report-and-PDF)
+- [Share a view-only scene](Share-a-view-only-scene)
 - [Test patterns](Test-Patterns)
 
 **Reference**
