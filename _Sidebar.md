@@ -4,37 +4,37 @@
 
 **Getting started**
 - [Install](Install)
-- [First start and workspace](First-Start-and-Workspace)
-- [Projects and snapshots](Projects-and-Snapshots)
-- [Several machines](Several-Machines)
+- [First Start and Workspace](First-Start-and-Workspace)
+- [Projects and Snapshots](Projects-and-Snapshots)
+- [Several Machines](Several-Machines)
 
 **Interface**
-- [Interface tour](Interface-Tour)
+- [Interface Tour](Interface-Tour)
 - [Menus](Menus)
 - [Outliner](Outliner)
 - [Properties](Properties)
 - [Summary and History](Summary-and-History)
-- [3D view](3D-View)
-- [View modes](View-Modes)
-- [Keyboard shortcuts](Keyboard-Shortcuts)
+- [3D View](3D-View)
+- [View Modes](View-Modes)
+- [Keyboard Shortcuts](Keyboard-Shortcuts)
 
 **Workflow**
-- [Blender export and import](Blender-Export-and-Import)
-- [Placing projectors](Placing-Projectors)
+- [Blender Export and Import](Blender-Export-and-Import)
+- [Placing Projectors](Placing-Projectors)
 - [Analysis](Analysis)
 - [Variations and Compare](Setups-and-Compare)
-- [Measure tools](Measure-Tools)
+- [Measure Tools](Measure-Tools)
 - [Textures](Textures)
 - [People](People)
 - [Report and PDF](Report-and-PDF)
 - [Share a view-only scene](Share-a-view-only-scene)
-- [Test patterns](Test-Patterns)
+- [Test Patterns](Test-Patterns)
 
 **Reference**
 - [Projector database](Projector-Database)
-- [Physics model](Physics-Model)
+- [Physics model and limits](Physics-Model)
 - [Project files](Project-Files)
-- [FAQ](FAQ)
+- [FAQ and troubleshooting](FAQ)
 - [Glossary](Glossary)
 
 **Download and legal**
